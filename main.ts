@@ -1,9 +1,7 @@
 input.onButtonPressed(Button.A, function () {
-    radio.sendString("Dit is een test")
+    radio.sendString("Hallo daar")
 })
 radio.onReceivedString(function (receivedString) {
     basic.showString(receivedString)
 })
-basic.forever(function () {
-    radio.setGroup(120)
-})
+radio.setGroup(125)
